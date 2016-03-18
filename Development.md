@@ -1,7 +1,18 @@
 # Dev environment configuration
 
 ## Mac (w/Eclipse)
-TBD
+Cry. And be very sad.
+
+## Mac (w/IntelliJ)
+(pre-req: install homebrew)
+
+1. Install SDKMan: `curl -s get.sdkman.io | bash`
+2. Install Grails 2.3.11: `sdk install grails 2.3.11`
+3. Install mysql: `brew install mysql`
+4. Install IntelliJ: `brew cask install intellij-idea`
+5. Clone this repo.
+6. Run IntelliJ and open this existing folder.
+7. When running IntelliJ, point to grails installation folder (inside SDKman folder)
 
 ## Windows 10 (w/IntelliJ)
 * Install 1.8 java version "1.8.0_31"
