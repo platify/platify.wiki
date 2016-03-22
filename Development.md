@@ -1,7 +1,14 @@
 # Dev environment configuration
 
-## Mac (w/Eclipse)
-Cry. And be very sad.
+## Eclipse
+1) Download and extract grails-2.3.11
+2) Download and extract Eclipse Luna from eclipse.org (at the time of writing, Mars.2 is the latest, but the GGTS plugin doesn't work with that version).
+3) Download and extract tc server (so you can debug in realtime): https://network.pivotal.io/products/pivotal-tcserver
+4) Drag the GGTS plugin (the install button) from the eclipse marketplace onto your workbench (https://marketplace.eclipse.org/content/groovygrails-tool-suite-ggts-eclipse).
+
+Once you have the GGTS plugin running, you can point your settings to the correct version of grails (under eclipse preferences->groovy->grails) and create a server instance using the tc server directory you extracted in step 3. When creating the tc server, you will be prompted to select a template. I suggest 'base'.
+
+Then you can create a new eclipse grails project, and point it to the platify git repository as its external location. 
 
 ## Mac (w/IntelliJ)
 (pre-req: install homebrew)
