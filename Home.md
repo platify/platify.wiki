@@ -45,6 +45,7 @@ The purpose of this role is only for developers, being not only administrators o
 
 
 This project is the integration of the following three projects with new some features:
+
 [SAMS (North-South team):] (https://github.com/surnorte/capstone)               
 [ADAM (Around-the-World team):] (https://github.com/alexGalushka/CapStone_HES_2015)
 [Dose Response (West-East team):] (https://github.com/massfords/we99)           
