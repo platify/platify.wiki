@@ -1,9 +1,10 @@
 # Welcome
 
-This capstone project will allow you not only to build, configure and use plate templates to define experimental plate sets, but also to parse the output of experimental equipment, inspect the results and generate CSV files for exporting data.
+This project will allow you to build, configure and use plate templates to define experimental plate sets, and also to parse the output of experimental equipment, inspect the results and generate CSV files for exporting data.
 
 The project has been divided into different modules:
 * Plate Editor
+* Liquid Handler Mapper
 * Output Parser
 * Result Analysis
 * User Administration
@@ -44,7 +45,7 @@ Will be able to create/modify/delete users plus all the scientists capabilities.
 The purpose of this role is only for developers, being not only administrators of the system, but also having access to the console to execute scripts directly on the server.
 
 
-This project is the integration of the following three projects with new some features:
+This project is the integration of the following three projects, with additional features:
 
 [SAMS (North-South team):] (https://github.com/surnorte/capstone)
 
